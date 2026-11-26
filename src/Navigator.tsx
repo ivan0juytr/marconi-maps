@@ -6,7 +6,7 @@ import {useIndoorTracking} from './useIndoorTracking';
 import {
  ArrowLeft,ArrowRight,ArrowUp,Check,CheckCircle2,ChevronDown,ChevronUp,
  Compass,Footprints,HelpCircle,Layers3,LocateFixed,MapPin,Minus,Navigation2,Plus,
- QrCode,RotateCcw,Search,Settings2,ShieldAlert,Signal,SlidersHorizontal,Stairs,
+ QrCode,RotateCcw,Search,Settings2,ShieldAlert,Signal,SlidersHorizontal,ArrowUpDown,
  X,Info,MoveUpRight,Route as RouteIcon
 } from 'lucide-react';
 import './visitor.css';
@@ -173,7 +173,7 @@ export default function Navigator({plan,onBack}:Props){
        <label>Il tuo piano</label><div className="v-floor-choice">{FLOORS.map(f=><button key={f} className={startFloor===f?'active':''} onClick={()=>setStartFloor(f)}>{f===0?'Terra':`${f}°`}</button>)}</div>
        <label htmlFor="v-manual-start">L'aula o il punto in cui ti trovi</label><div className="v-select-wrap"><MapPin size={17}/><select id="v-manual-start" value={manualOptions.some(n=>n.id===startManual)?startManual:manualOptions[0]?.id??''} onChange={e=>setStartManual(e.target.value)}>{manualOptions.map(n=><option key={n.id} value={n.id}>{describe(n)}</option>)}</select><ChevronDown size={17}/></div>
       </div>:<div className="v-qr-group"><div className="v-qr-icon"><QrCode size={26}/></div><div><strong>{qrFromUrl?'QR rilevato dal link':'Partenza tramite QR'}</strong><p>Scansiona il QR affisso nella scuola con la fotocamera del telefono. Per una prova puoi scegliere un punto qui sotto.</p></div><div className="v-select-wrap"><QrCode size={17}/><select aria-label="Punto QR di partenza" value={qr} onChange={e=>setQr(e.target.value)}><option value="">Seleziona punto QR…</option>{qrs.map(n=><option key={n.id} value={n.id}>{describe(n)}</option>)}</select><ChevronDown size={17}/></div></div>}
-      {route.length>0&&<div className="v-preview-summary"><div><RouteIcon size={18}/><strong>{Math.round(allDistance/pixelsPerMeter)} m*</strong><small>Tragitto stimato</small></div><div><Stairs size={18}/><strong>{verticalFloors} {verticalFloors===1?'piano':'piani'}</strong><small>Dislivello</small></div><div><Layers3 size={18}/><strong>{legs.length} {legs.length===1?'livello':'livelli'}</strong><small>Da attraversare</small></div></div>}
+      {route.length>0&&<div className="v-preview-summary"><div><RouteIcon size={18}/><strong>{Math.round(allDistance/pixelsPerMeter)} m*</strong><small>Tragitto stimato</small></div><div><ArrowUpDown size={18}/><strong>{verticalFloors} {verticalFloors===1?'piano':'piani'}</strong><small>Dislivello</small></div><div><Layers3 size={18}/><strong>{legs.length} {legs.length===1?'livello':'livelli'}</strong><small>Da attraversare</small></div></div>}
       <button className="v-primary" disabled={!canStart} onClick={begin}><Navigation2 size={19} fill="currentColor"/>{canStart?'Avvia navigazione':'Scegli la destinazione'}<ArrowRight size={18}/></button>
       <p className="v-footnote">* Le distanze sono indicative: la scala della mappa deve ancora essere calibrata.</p>
     </>:<>
@@ -181,7 +181,7 @@ export default function Navigator({plan,onBack}:Props){
       <div className="v-progress-top"><span>{finished?'100%':'Avanzamento stimato'}</span><strong>{finished?'Completato':`${Math.max(0,Math.round(remainingDistance))} m* rimanenti`}</strong></div>
       <div className="v-progress-track"><div style={{width:`${finished?100:allDistance?Math.min(100,Math.max(2,100*((legs.slice(0,legIndex).reduce((s,l)=>s+l.length,0)+inLeg)/allDistance))):0}%`}}/></div>
       <div className="v-next-step"><div className="v-next-icon">{nextLeg?<MoveUpRight size={25}/>:<Navigation2 size={25}/>}</div><div><span>INDICAZIONE</span><strong>{finished?'Benvenuto!':activeInstruction}</strong><small>{turn?.subtitle??(nextLeg?`Per raggiungere ${floorLabel(nextLeg.floor)}`:'Rimani sul percorso evidenziato in rosa')}</small></div></div>
-      {nextLeg&&!finished&&<button className="v-stair-confirm" onClick={confirmStairs}><Stairs size={18}/> Sono arrivato al {floorLabel(nextLeg.floor)} <ArrowRight size={17}/></button>}
+      {nextLeg&&!finished&&<button className="v-stair-confirm" onClick={confirmStairs}><ArrowUpDown size={18}/> Sono arrivato al {floorLabel(nextLeg.floor)} <ArrowRight size={17}/></button>}
       {!nextLeg&&!finished&&<button className="v-stair-confirm" onClick={()=>setFinished(true)}><CheckCircle2 size={18}/> Confermo: sono arrivato al laboratorio</button>}
       <div className="v-sensor-row"><div className="v-sensor-state"><span className={`v-small-led ${tracking.data.status==='attivo'?'live':''}`}/><strong>{stateStatus}</strong><small>{tracking.data.steps} passi · {statusGPS}</small></div><button className={tracking.data.status==='attivo'?'v-sensor-btn on':'v-sensor-btn'} onClick={()=>tracking.data.status==='attivo'||tracking.data.status==='non-supportato'?tracking.stop():tracking.start()}>{tracking.data.status==='attivo'?'Disattiva':'Attiva sensori'}</button></div>
       {tracking.data.motionError&&<p className="v-error"><Info size={14}/>{tracking.data.motionError}</p>}
