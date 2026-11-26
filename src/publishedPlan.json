@@ -1,0 +1,1635 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": "L270",
+      "x": 219,
+      "y": 270,
+      "kind": "corridor",
+      "label": "Corridoio sinistro nord",
+      "floor": "all"
+    },
+    {
+      "id": "L340",
+      "x": 219,
+      "y": 340,
+      "kind": "corridor",
+      "label": "Corridoio sinistro",
+      "floor": "all"
+    },
+    {
+      "id": "L410",
+      "x": 219,
+      "y": 410,
+      "kind": "corridor",
+      "label": "Corridoio sinistro",
+      "floor": "all"
+    },
+    {
+      "id": "L480",
+      "x": 219,
+      "y": 480,
+      "kind": "corridor",
+      "label": "Corridoio sinistro",
+      "floor": "all"
+    },
+    {
+      "id": "L550",
+      "x": 219,
+      "y": 550,
+      "kind": "corridor",
+      "label": "Corridoio sinistro",
+      "floor": "all"
+    },
+    {
+      "id": "L632",
+      "x": 219,
+      "y": 632,
+      "kind": "corridor",
+      "label": "Corridoio sinistro · scala C",
+      "floor": "all"
+    },
+    {
+      "id": "L760",
+      "x": 219,
+      "y": 760,
+      "kind": "corridor",
+      "label": "Corridoio sinistro · angolo",
+      "floor": "all"
+    },
+    {
+      "id": "H270",
+      "x": 270,
+      "y": 760,
+      "kind": "corridor",
+      "label": "Corridoio orizzontale",
+      "floor": "all"
+    },
+    {
+      "id": "H340",
+      "x": 340,
+      "y": 760,
+      "kind": "corridor",
+      "label": "Corridoio orizzontale · scala A",
+      "floor": "all"
+    },
+    {
+      "id": "H410",
+      "x": 410,
+      "y": 760,
+      "kind": "corridor",
+      "label": "Corridoio orizzontale",
+      "floor": "all"
+    },
+    {
+      "id": "H480",
+      "x": 480,
+      "y": 760,
+      "kind": "corridor",
+      "label": "Corridoio orizzontale",
+      "floor": "all"
+    },
+    {
+      "id": "H550",
+      "x": 550,
+      "y": 760,
+      "kind": "corridor",
+      "label": "Corridoio orizzontale",
+      "floor": "all"
+    },
+    {
+      "id": "H620",
+      "x": 620,
+      "y": 760,
+      "kind": "corridor",
+      "label": "Corridoio orizzontale",
+      "floor": "all"
+    },
+    {
+      "id": "R760",
+      "x": 642,
+      "y": 760,
+      "kind": "corridor",
+      "label": "Corridoio destro · angolo",
+      "floor": "all"
+    },
+    {
+      "id": "R632",
+      "x": 642,
+      "y": 632,
+      "kind": "corridor",
+      "label": "Corridoio destro · scala B",
+      "floor": "all"
+    },
+    {
+      "id": "R550",
+      "x": 642,
+      "y": 550,
+      "kind": "corridor",
+      "label": "Corridoio destro",
+      "floor": "all"
+    },
+    {
+      "id": "R480",
+      "x": 642,
+      "y": 480,
+      "kind": "corridor",
+      "label": "Corridoio destro",
+      "floor": "all"
+    },
+    {
+      "id": "R410",
+      "x": 642,
+      "y": 410,
+      "kind": "corridor",
+      "label": "Corridoio destro",
+      "floor": "all"
+    },
+    {
+      "id": "R340",
+      "x": 642,
+      "y": 340,
+      "kind": "corridor",
+      "label": "Corridoio destro",
+      "floor": "all"
+    },
+    {
+      "id": "R270",
+      "x": 642,
+      "y": 270,
+      "kind": "corridor",
+      "label": "Corridoio destro nord",
+      "floor": "all"
+    },
+    {
+      "id": "stA",
+      "x": 340,
+      "y": 717,
+      "kind": "stair",
+      "label": "Scala A · centrale",
+      "floor": "all"
+    },
+    {
+      "id": "stB",
+      "x": 670,
+      "y": 632,
+      "kind": "stair",
+      "label": "Scala B · destra",
+      "floor": "all"
+    },
+    {
+      "id": "stC",
+      "x": 188,
+      "y": 632,
+      "kind": "stair",
+      "label": "Scala C · sinistra",
+      "floor": "all"
+    },
+    {
+      "id": "qr0",
+      "x": 340,
+      "y": 798,
+      "kind": "qr",
+      "label": "QR ingresso · POSIZIONE DA VERIFICARE",
+      "floor": 0
+    },
+    {
+      "id": "f1_aula_01",
+      "x": 681,
+      "y": 335,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 1"
+    },
+    {
+      "id": "f1_aula_02",
+      "x": 681,
+      "y": 395,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 2"
+    },
+    {
+      "id": "f1_aula_03",
+      "x": 681,
+      "y": 447,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 3 (?)"
+    },
+    {
+      "id": "f1_aula_04",
+      "x": 681,
+      "y": 512,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 4"
+    },
+    {
+      "id": "f1_aula_05",
+      "x": 681,
+      "y": 704,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 5"
+    },
+    {
+      "id": "f1_aula_06",
+      "x": 681,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 6"
+    },
+    {
+      "id": "f1_aula_07",
+      "x": 626,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 7"
+    },
+    {
+      "id": "f1_aula_08",
+      "x": 581,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 8"
+    },
+    {
+      "id": "f1_aula_09",
+      "x": 535,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 9"
+    },
+    {
+      "id": "f1_aula_10",
+      "x": 490,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 10"
+    },
+    {
+      "id": "f1_aula_11",
+      "x": 444,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 11"
+    },
+    {
+      "id": "f1_aula_12",
+      "x": 400,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 12"
+    },
+    {
+      "id": "f1_aula_13",
+      "x": 355,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 13"
+    },
+    {
+      "id": "f1_aula_14",
+      "x": 310,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 14"
+    },
+    {
+      "id": "f1_aula_15",
+      "x": 258,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 15"
+    },
+    {
+      "id": "f1_aula_16",
+      "x": 182,
+      "y": 852,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 16 (?)"
+    },
+    {
+      "id": "f1_aula_17",
+      "x": 181,
+      "y": 708,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 17"
+    },
+    {
+      "id": "f1_aula_18",
+      "x": 181,
+      "y": 550,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 18"
+    },
+    {
+      "id": "f1_aula_19",
+      "x": 181,
+      "y": 472,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 19"
+    },
+    {
+      "id": "f1_aula_20",
+      "x": 181,
+      "y": 404,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 20"
+    },
+    {
+      "id": "f1_aula_21",
+      "x": 181,
+      "y": 337,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 21"
+    },
+    {
+      "id": "f1_aula_22",
+      "x": 265,
+      "y": 694,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 22"
+    },
+    {
+      "id": "f1_aula_23",
+      "x": 304,
+      "y": 694,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 23"
+    },
+    {
+      "id": "f1_aula_24",
+      "x": 377,
+      "y": 694,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 24"
+    },
+    {
+      "id": "f1_aula_25",
+      "x": 422,
+      "y": 694,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 25"
+    },
+    {
+      "id": "f1_aula_26",
+      "x": 466,
+      "y": 694,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 26"
+    },
+    {
+      "id": "f1_aula_27",
+      "x": 568,
+      "y": 694,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 27"
+    },
+    {
+      "id": "f1_aula_28",
+      "x": 619,
+      "y": 694,
+      "kind": "room",
+      "floor": 1,
+      "label": "P1 · Aula 28"
+    },
+    {
+      "id": "f2_aula_01",
+      "x": 681,
+      "y": 335,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 1"
+    },
+    {
+      "id": "f2_aula_02",
+      "x": 681,
+      "y": 395,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 2"
+    },
+    {
+      "id": "f2_aula_03",
+      "x": 681,
+      "y": 447,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 3 (?)"
+    },
+    {
+      "id": "f2_aula_04",
+      "x": 681,
+      "y": 512,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 4"
+    },
+    {
+      "id": "f2_aula_05",
+      "x": 681,
+      "y": 704,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 5"
+    },
+    {
+      "id": "f2_aula_06",
+      "x": 681,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 6"
+    },
+    {
+      "id": "f2_aula_07",
+      "x": 626,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 7"
+    },
+    {
+      "id": "f2_aula_08",
+      "x": 581,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 8"
+    },
+    {
+      "id": "f2_aula_09",
+      "x": 535,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 9"
+    },
+    {
+      "id": "f2_aula_10",
+      "x": 490,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 10"
+    },
+    {
+      "id": "f2_aula_11",
+      "x": 444,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 11"
+    },
+    {
+      "id": "f2_aula_12",
+      "x": 400,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 12"
+    },
+    {
+      "id": "f2_aula_13",
+      "x": 355,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 13"
+    },
+    {
+      "id": "f2_aula_14",
+      "x": 310,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 14"
+    },
+    {
+      "id": "f2_aula_15",
+      "x": 258,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 15"
+    },
+    {
+      "id": "f2_aula_16",
+      "x": 182,
+      "y": 852,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 16 (?)"
+    },
+    {
+      "id": "f2_aula_17",
+      "x": 181,
+      "y": 708,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 17"
+    },
+    {
+      "id": "f2_aula_18",
+      "x": 181,
+      "y": 550,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 18"
+    },
+    {
+      "id": "f2_aula_19",
+      "x": 181,
+      "y": 472,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 19"
+    },
+    {
+      "id": "f2_aula_20",
+      "x": 181,
+      "y": 404,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 20"
+    },
+    {
+      "id": "f2_aula_21",
+      "x": 181,
+      "y": 337,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 21"
+    },
+    {
+      "id": "f2_aula_22",
+      "x": 265,
+      "y": 694,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 22"
+    },
+    {
+      "id": "f2_aula_23",
+      "x": 304,
+      "y": 694,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 23"
+    },
+    {
+      "id": "f2_aula_24",
+      "x": 377,
+      "y": 694,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 24"
+    },
+    {
+      "id": "f2_aula_25",
+      "x": 422,
+      "y": 694,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 25"
+    },
+    {
+      "id": "f2_aula_26",
+      "x": 466,
+      "y": 694,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 26"
+    },
+    {
+      "id": "f2_aula_27",
+      "x": 568,
+      "y": 694,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 27"
+    },
+    {
+      "id": "f2_aula_28",
+      "x": 619,
+      "y": 694,
+      "kind": "room",
+      "floor": 2,
+      "label": "P2 · Aula 28"
+    },
+    {
+      "id": "f3_aula_01",
+      "x": 681,
+      "y": 335,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 1"
+    },
+    {
+      "id": "f3_aula_02",
+      "x": 681,
+      "y": 395,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 2"
+    },
+    {
+      "id": "f3_aula_03",
+      "x": 681,
+      "y": 447,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 3 (?)"
+    },
+    {
+      "id": "f3_aula_04",
+      "x": 681,
+      "y": 512,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 4"
+    },
+    {
+      "id": "f3_aula_05",
+      "x": 681,
+      "y": 704,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 5"
+    },
+    {
+      "id": "f3_aula_06",
+      "x": 681,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 6"
+    },
+    {
+      "id": "f3_aula_07",
+      "x": 626,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 7"
+    },
+    {
+      "id": "f3_aula_08",
+      "x": 581,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 8"
+    },
+    {
+      "id": "f3_aula_09",
+      "x": 535,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 9"
+    },
+    {
+      "id": "f3_aula_10",
+      "x": 490,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 10"
+    },
+    {
+      "id": "f3_aula_11",
+      "x": 444,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 11"
+    },
+    {
+      "id": "f3_aula_12",
+      "x": 400,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 12"
+    },
+    {
+      "id": "f3_aula_13",
+      "x": 355,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 13"
+    },
+    {
+      "id": "f3_aula_14",
+      "x": 310,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 14"
+    },
+    {
+      "id": "f3_aula_15",
+      "x": 258,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 15"
+    },
+    {
+      "id": "f3_aula_16",
+      "x": 182,
+      "y": 852,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 16 (?)"
+    },
+    {
+      "id": "f3_aula_17",
+      "x": 181,
+      "y": 708,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 17"
+    },
+    {
+      "id": "f3_aula_18",
+      "x": 181,
+      "y": 550,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 18"
+    },
+    {
+      "id": "f3_aula_19",
+      "x": 181,
+      "y": 472,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 19"
+    },
+    {
+      "id": "f3_aula_20",
+      "x": 181,
+      "y": 404,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 20"
+    },
+    {
+      "id": "f3_aula_21",
+      "x": 181,
+      "y": 337,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 21"
+    },
+    {
+      "id": "f3_aula_22",
+      "x": 265,
+      "y": 694,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 22"
+    },
+    {
+      "id": "f3_aula_23",
+      "x": 304,
+      "y": 694,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 23"
+    },
+    {
+      "id": "f3_aula_24",
+      "x": 377,
+      "y": 694,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 24"
+    },
+    {
+      "id": "f3_aula_25",
+      "x": 422,
+      "y": 694,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 25"
+    },
+    {
+      "id": "f3_aula_26",
+      "x": 466,
+      "y": 694,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 26"
+    },
+    {
+      "id": "f3_aula_27",
+      "x": 568,
+      "y": 694,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 27"
+    },
+    {
+      "id": "f3_aula_28",
+      "x": 619,
+      "y": 694,
+      "kind": "room",
+      "floor": 3,
+      "label": "P3 · Aula 28"
+    },
+    {
+      "id": "f4_aula_01",
+      "x": 681,
+      "y": 335,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 1"
+    },
+    {
+      "id": "f4_aula_02",
+      "x": 681,
+      "y": 395,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 2"
+    },
+    {
+      "id": "f4_aula_03",
+      "x": 681,
+      "y": 447,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 3 (?)"
+    },
+    {
+      "id": "f4_aula_04",
+      "x": 681,
+      "y": 512,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 4"
+    },
+    {
+      "id": "f4_aula_05",
+      "x": 681,
+      "y": 704,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 5"
+    },
+    {
+      "id": "f4_aula_06",
+      "x": 681,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 6"
+    },
+    {
+      "id": "f4_aula_07",
+      "x": 626,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 7"
+    },
+    {
+      "id": "f4_aula_08",
+      "x": 581,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 8"
+    },
+    {
+      "id": "f4_aula_09",
+      "x": 535,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 9"
+    },
+    {
+      "id": "f4_aula_10",
+      "x": 490,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 10"
+    },
+    {
+      "id": "f4_aula_11",
+      "x": 444,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 11"
+    },
+    {
+      "id": "f4_aula_12",
+      "x": 400,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 12"
+    },
+    {
+      "id": "f4_aula_13",
+      "x": 355,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 13"
+    },
+    {
+      "id": "f4_aula_14",
+      "x": 310,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 14"
+    },
+    {
+      "id": "f4_aula_15",
+      "x": 258,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 15"
+    },
+    {
+      "id": "f4_aula_16",
+      "x": 182,
+      "y": 852,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 16 (?)"
+    },
+    {
+      "id": "f4_aula_17",
+      "x": 181,
+      "y": 708,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 17"
+    },
+    {
+      "id": "f4_aula_18",
+      "x": 181,
+      "y": 550,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 18"
+    },
+    {
+      "id": "f4_aula_19",
+      "x": 181,
+      "y": 472,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 19"
+    },
+    {
+      "id": "f4_aula_20",
+      "x": 181,
+      "y": 404,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 20"
+    },
+    {
+      "id": "f4_aula_21",
+      "x": 181,
+      "y": 337,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 21"
+    },
+    {
+      "id": "f4_aula_22",
+      "x": 265,
+      "y": 694,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 22"
+    },
+    {
+      "id": "f4_aula_23",
+      "x": 304,
+      "y": 694,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 23"
+    },
+    {
+      "id": "f4_aula_24",
+      "x": 377,
+      "y": 694,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 24"
+    },
+    {
+      "id": "f4_aula_25",
+      "x": 422,
+      "y": 694,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 25"
+    },
+    {
+      "id": "f4_aula_26",
+      "x": 466,
+      "y": 694,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 26"
+    },
+    {
+      "id": "f4_aula_27",
+      "x": 568,
+      "y": 694,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 27"
+    },
+    {
+      "id": "f4_aula_28",
+      "x": 619,
+      "y": 694,
+      "kind": "room",
+      "floor": 4,
+      "label": "P4 · Aula 28"
+    }
+  ],
+  "edges": [
+    {
+      "a": "L270",
+      "b": "L340"
+    },
+    {
+      "a": "L340",
+      "b": "L410"
+    },
+    {
+      "a": "L410",
+      "b": "L480"
+    },
+    {
+      "a": "L480",
+      "b": "L550"
+    },
+    {
+      "a": "L550",
+      "b": "L632"
+    },
+    {
+      "a": "L632",
+      "b": "L760"
+    },
+    {
+      "a": "L760",
+      "b": "H270"
+    },
+    {
+      "a": "H270",
+      "b": "H340"
+    },
+    {
+      "a": "H340",
+      "b": "H410"
+    },
+    {
+      "a": "H410",
+      "b": "H480"
+    },
+    {
+      "a": "H480",
+      "b": "H550"
+    },
+    {
+      "a": "H550",
+      "b": "H620"
+    },
+    {
+      "a": "H620",
+      "b": "R760"
+    },
+    {
+      "a": "R760",
+      "b": "R632"
+    },
+    {
+      "a": "R632",
+      "b": "R550"
+    },
+    {
+      "a": "R550",
+      "b": "R480"
+    },
+    {
+      "a": "R480",
+      "b": "R410"
+    },
+    {
+      "a": "R410",
+      "b": "R340"
+    },
+    {
+      "a": "R340",
+      "b": "R270"
+    },
+    {
+      "a": "stA",
+      "b": "H340"
+    },
+    {
+      "a": "stB",
+      "b": "R632"
+    },
+    {
+      "a": "stC",
+      "b": "L632"
+    },
+    {
+      "a": "f1_aula_01",
+      "b": "R340"
+    },
+    {
+      "a": "f1_aula_02",
+      "b": "R410"
+    },
+    {
+      "a": "f1_aula_03",
+      "b": "R480"
+    },
+    {
+      "a": "f1_aula_04",
+      "b": "R550"
+    },
+    {
+      "a": "f1_aula_05",
+      "b": "R632"
+    },
+    {
+      "a": "f1_aula_06",
+      "b": "R760"
+    },
+    {
+      "a": "f1_aula_07",
+      "b": "H620"
+    },
+    {
+      "a": "f1_aula_08",
+      "b": "H550"
+    },
+    {
+      "a": "f1_aula_09",
+      "b": "H550"
+    },
+    {
+      "a": "f1_aula_10",
+      "b": "H480"
+    },
+    {
+      "a": "f1_aula_11",
+      "b": "H410"
+    },
+    {
+      "a": "f1_aula_12",
+      "b": "H410"
+    },
+    {
+      "a": "f1_aula_13",
+      "b": "H340"
+    },
+    {
+      "a": "f1_aula_14",
+      "b": "H270"
+    },
+    {
+      "a": "f1_aula_15",
+      "b": "H270"
+    },
+    {
+      "a": "f1_aula_16",
+      "b": "L760"
+    },
+    {
+      "a": "f1_aula_17",
+      "b": "L760"
+    },
+    {
+      "a": "f1_aula_18",
+      "b": "L550"
+    },
+    {
+      "a": "f1_aula_19",
+      "b": "L480"
+    },
+    {
+      "a": "f1_aula_20",
+      "b": "L410"
+    },
+    {
+      "a": "f1_aula_21",
+      "b": "L340"
+    },
+    {
+      "a": "f1_aula_22",
+      "b": "H270"
+    },
+    {
+      "a": "f1_aula_23",
+      "b": "H340"
+    },
+    {
+      "a": "f1_aula_24",
+      "b": "H410"
+    },
+    {
+      "a": "f1_aula_25",
+      "b": "H410"
+    },
+    {
+      "a": "f1_aula_26",
+      "b": "H480"
+    },
+    {
+      "a": "f1_aula_27",
+      "b": "H550"
+    },
+    {
+      "a": "f1_aula_28",
+      "b": "H620"
+    },
+    {
+      "a": "f2_aula_01",
+      "b": "R340"
+    },
+    {
+      "a": "f2_aula_02",
+      "b": "R410"
+    },
+    {
+      "a": "f2_aula_03",
+      "b": "R480"
+    },
+    {
+      "a": "f2_aula_04",
+      "b": "R550"
+    },
+    {
+      "a": "f2_aula_05",
+      "b": "R632"
+    },
+    {
+      "a": "f2_aula_06",
+      "b": "R760"
+    },
+    {
+      "a": "f2_aula_07",
+      "b": "H620"
+    },
+    {
+      "a": "f2_aula_08",
+      "b": "H550"
+    },
+    {
+      "a": "f2_aula_09",
+      "b": "H550"
+    },
+    {
+      "a": "f2_aula_10",
+      "b": "H480"
+    },
+    {
+      "a": "f2_aula_11",
+      "b": "H410"
+    },
+    {
+      "a": "f2_aula_12",
+      "b": "H410"
+    },
+    {
+      "a": "f2_aula_13",
+      "b": "H340"
+    },
+    {
+      "a": "f2_aula_14",
+      "b": "H270"
+    },
+    {
+      "a": "f2_aula_15",
+      "b": "H270"
+    },
+    {
+      "a": "f2_aula_16",
+      "b": "L760"
+    },
+    {
+      "a": "f2_aula_17",
+      "b": "L760"
+    },
+    {
+      "a": "f2_aula_18",
+      "b": "L550"
+    },
+    {
+      "a": "f2_aula_19",
+      "b": "L480"
+    },
+    {
+      "a": "f2_aula_20",
+      "b": "L410"
+    },
+    {
+      "a": "f2_aula_21",
+      "b": "L340"
+    },
+    {
+      "a": "f2_aula_22",
+      "b": "H270"
+    },
+    {
+      "a": "f2_aula_23",
+      "b": "H340"
+    },
+    {
+      "a": "f2_aula_24",
+      "b": "H410"
+    },
+    {
+      "a": "f2_aula_25",
+      "b": "H410"
+    },
+    {
+      "a": "f2_aula_26",
+      "b": "H480"
+    },
+    {
+      "a": "f2_aula_27",
+      "b": "H550"
+    },
+    {
+      "a": "f2_aula_28",
+      "b": "H620"
+    },
+    {
+      "a": "f3_aula_01",
+      "b": "R340"
+    },
+    {
+      "a": "f3_aula_02",
+      "b": "R410"
+    },
+    {
+      "a": "f3_aula_03",
+      "b": "R480"
+    },
+    {
+      "a": "f3_aula_04",
+      "b": "R550"
+    },
+    {
+      "a": "f3_aula_05",
+      "b": "R632"
+    },
+    {
+      "a": "f3_aula_06",
+      "b": "R760"
+    },
+    {
+      "a": "f3_aula_07",
+      "b": "H620"
+    },
+    {
+      "a": "f3_aula_08",
+      "b": "H550"
+    },
+    {
+      "a": "f3_aula_09",
+      "b": "H550"
+    },
+    {
+      "a": "f3_aula_10",
+      "b": "H480"
+    },
+    {
+      "a": "f3_aula_11",
+      "b": "H410"
+    },
+    {
+      "a": "f3_aula_12",
+      "b": "H410"
+    },
+    {
+      "a": "f3_aula_13",
+      "b": "H340"
+    },
+    {
+      "a": "f3_aula_14",
+      "b": "H270"
+    },
+    {
+      "a": "f3_aula_15",
+      "b": "H270"
+    },
+    {
+      "a": "f3_aula_16",
+      "b": "L760"
+    },
+    {
+      "a": "f3_aula_17",
+      "b": "L760"
+    },
+    {
+      "a": "f3_aula_18",
+      "b": "L550"
+    },
+    {
+      "a": "f3_aula_19",
+      "b": "L480"
+    },
+    {
+      "a": "f3_aula_20",
+      "b": "L410"
+    },
+    {
+      "a": "f3_aula_21",
+      "b": "L340"
+    },
+    {
+      "a": "f3_aula_22",
+      "b": "H270"
+    },
+    {
+      "a": "f3_aula_23",
+      "b": "H340"
+    },
+    {
+      "a": "f3_aula_24",
+      "b": "H410"
+    },
+    {
+      "a": "f3_aula_25",
+      "b": "H410"
+    },
+    {
+      "a": "f3_aula_26",
+      "b": "H480"
+    },
+    {
+      "a": "f3_aula_27",
+      "b": "H550"
+    },
+    {
+      "a": "f3_aula_28",
+      "b": "H620"
+    },
+    {
+      "a": "f4_aula_01",
+      "b": "R340"
+    },
+    {
+      "a": "f4_aula_02",
+      "b": "R410"
+    },
+    {
+      "a": "f4_aula_03",
+      "b": "R480"
+    },
+    {
+      "a": "f4_aula_04",
+      "b": "R550"
+    },
+    {
+      "a": "f4_aula_05",
+      "b": "R632"
+    },
+    {
+      "a": "f4_aula_06",
+      "b": "R760"
+    },
+    {
+      "a": "f4_aula_07",
+      "b": "H620"
+    },
+    {
+      "a": "f4_aula_08",
+      "b": "H550"
+    },
+    {
+      "a": "f4_aula_09",
+      "b": "H550"
+    },
+    {
+      "a": "f4_aula_10",
+      "b": "H480"
+    },
+    {
+      "a": "f4_aula_11",
+      "b": "H410"
+    },
+    {
+      "a": "f4_aula_12",
+      "b": "H410"
+    },
+    {
+      "a": "f4_aula_13",
+      "b": "H340"
+    },
+    {
+      "a": "f4_aula_14",
+      "b": "H270"
+    },
+    {
+      "a": "f4_aula_15",
+      "b": "H270"
+    },
+    {
+      "a": "f4_aula_16",
+      "b": "L760"
+    },
+    {
+      "a": "f4_aula_17",
+      "b": "L760"
+    },
+    {
+      "a": "f4_aula_18",
+      "b": "L550"
+    },
+    {
+      "a": "f4_aula_19",
+      "b": "L480"
+    },
+    {
+      "a": "f4_aula_20",
+      "b": "L410"
+    },
+    {
+      "a": "f4_aula_21",
+      "b": "L340"
+    },
+    {
+      "a": "f4_aula_22",
+      "b": "H270"
+    },
+    {
+      "a": "f4_aula_23",
+      "b": "H340"
+    },
+    {
+      "a": "f4_aula_24",
+      "b": "H410"
+    },
+    {
+      "a": "f4_aula_25",
+      "b": "H410"
+    },
+    {
+      "a": "f4_aula_26",
+      "b": "H480"
+    },
+    {
+      "a": "f4_aula_27",
+      "b": "H550"
+    },
+    {
+      "a": "f4_aula_28",
+      "b": "H620"
+    },
+    {
+      "a": "qr0",
+      "b": "H340"
+    }
+  ]
+}
